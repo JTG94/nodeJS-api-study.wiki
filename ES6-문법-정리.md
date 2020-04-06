@@ -58,7 +58,7 @@ https://noahlogs.tistory.com/26
 
 
 
-callback -> async.js -> Promise -> Generator(Co) -> async/await
+callback -> Promise -> Generator(Co) -> async/await
 
 # JavaScript Co 및 Generator와 Yield 
 ## Co
