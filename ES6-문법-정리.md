@@ -56,7 +56,21 @@ promiseTest(5)
 https://woowabros.github.io/experience/2017/12/01/es6-experience.html
 https://noahlogs.tistory.com/26
 
-# JavaScript Generator와 Yield 
+
+
+callback -> async.js -> Promise -> Generator(Co) -> async/await
+
+# JavaScript Co 및 Generator와 Yield 
+## Co
+- JavaScript 코드를 Java, Python, PHP처럼 동기식으로 표현할 수 있다.
+- generator를 마지막 까지 실행시켜주고, 실행결과로 promise 리턴
+- wrap 함수를 사용하면 generator 함수를 프로미스를 반환하는 함수로 변환 가능
+- try-catch 사용
+- generator와 async/await 유사점
+
+function* () -> async function()
+yield -> await 
+
 ## Generator
 - Generator는 쉽게 말해 Iterator의 반대쪽을 의미
 - Iterator가 값을 읽어오기 위한 인터페이스라면 Generator는 값을 쓰기 위한 인터페이스
@@ -118,6 +132,7 @@ g.next(3);
 
 참고 : https://kamang-it.tistory.com/entry/JavaScript-16Generator%EC%99%80-Yield
 
+https://meetup.toast.com/posts/73
 # 펼침연산자 (Spread Operator)
 - ...를 사용 
 - 새로운 공간을 할당받아 복사 함. (참조 x)
