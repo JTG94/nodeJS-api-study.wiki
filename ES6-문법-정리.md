@@ -58,7 +58,8 @@ https://noahlogs.tistory.com/26
 
 # JavaScript Generator와 Yield 
 ## Generator
-
+- Generator는 쉽게 말해 Iterator의 반대쪽을 의미
+- Iterator가 값을 읽어오기 위한 인터페이스라면 Generator는 값을 쓰기 위한 인터페이스
 ```
 function*<함수 명>(<파라미터>){
    syntax;
@@ -116,3 +117,44 @@ g.next(3);
 - 이를 통해서 비동기 콜에서 함수끼리 통신하게 만들 수도 있다.
 
 참고 : https://kamang-it.tistory.com/entry/JavaScript-16Generator%EC%99%80-Yield
+
+# 펼침연산자 (Spread Operator)
+- ...를 사용 
+- 새로운 공간을 할당받아 복사 함. (참조 x)
+- 배열에는 수많은 메서드가 있으므로 조작과 부수 효과로 인한 문제가 생길 수 있다.
+- 펼침 연산자를 사용하면 최소한의 코드로 배열을 빠르게 생성하고 조작할 수 있다. (Array, Map, Object 등의 컬렉션)
+- 기존 컬렉션을 조작하지 않음
+
+
+# 언더스코어 
+- 코딩을 도와주는 자바스크립트 라이브러리로 매우 작은 용량에 80여가지의 function을 제공.
+- npm i underscore --save 후 var _ = require('underscore'); 로 사용
+- 언더스코어 함수 중에는 ES5, ES6를 거쳐 내장함수로 이미 지원하는 함수들이 있으므로 이미 브라우저 내장함수로 지원하고있다면 성능을 위해 내장함수 이용
+
+- Context : bind로 묶어준다. 
+- iteratee : 반복처리 시키는 내용
+> context를 지정하지 않았을 경우 list의 내용들이 iteratee를 통해 처리 됨.
+> context가 있을 경우 this로 바인딩한다.
+
+## Collection Functions (Arrays or Objects)
+- each : 각 요소에 iteratee를 적용한 결과를 리턴
+- map : each와 비슷하지만 새로운 컬렉션을 만듬
+- reduce : 입력받은 리스트로부터 하나의 결과를 작성
+- reduceRight : reduce를 오른쪽부터 이어붙임
+- find : iteratee의 반환값이 true인 첫번째 값을 반환
+- filter : find와 다르게 true인 값을 리스트로 반환
+- where : list의 각 value에서 리스트에서 key-value값이 맞는 모든 properties를 반환
+- findWhere : where와 비슷하지만 처음값 하나만 리턴
+- reject : true면 포함 false면 제외
+- every : list내 모든게 참이여야 true를 반환
+- some : 하나라도 참이면 true
+- contains : list에 해당 value값이 있으면 참 (인덱스 설정도 가능)
+- invoke : list에서 methodName을 정의하면 해당 method를 이용 return값 반환
+- pluck : list에 property 이름이 동일한 값을 받아 새로운 리스트를 만든다.
+- max : 최대값 반환
+- min : 최소값 반환
+.
+.
+.
+이 외에도 많은 function들이 있다. 아래 사이트 참고 
+참고 : https://harrythegreat.tistory.com/entry/%EC%96%B8%EB%8D%94%EC%8A%A4%EC%BD%94%EC%96%B4-%EC%A0%95%EB%A6%AC
