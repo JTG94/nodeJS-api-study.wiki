@@ -8,14 +8,29 @@
 - constructor 메소드도 사용할 수 있고 extends를 통해서 클래스 상속도 가능
 
 
-## 2. let & const
+## 2. let & const (scope)
 ### const (상수)
 - const는 블록 범위, 값이 지정되면 나중에 바꿀 수 없다.
 - 재선언도 불가
+```
+function home() {
+    const list = ["apple", "orange", "watermelon"];
+    list.push("banana");
+    console.log(list);
+}
+
+home();
+```
+> 결과 : [ 'apple', 'orange', 'watermelon', 'banana' ]
+- const를 사용하더라도 배열과 오브젝트의 값을 변경하는 것은 가능.
+- immutable array 
 
 ### let (지역변수)
 - let은 블록 범위, 값이 지정되어도 값을 바꿀 수 있다.
-
+> 가이드 <br>
+>          1. const를 기본으로 사용한다. <br>
+>          2. 변경이 될 수 있는 변수는 let을 사용한다. <br>
+>          3. var는 사용하지 않는다.
 
 ## 3. Arrow Function
 - 함수 간결, 코드 단축
